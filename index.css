@@ -1,0 +1,41 @@
+body{
+    margin:0;
+}
+.container{
+    display: flex;
+    justify-content: space-evenly;
+    height: 100vh;
+    background-color: rgb(5, 5, 70);
+    align-items: center;
+}
+#guest-title, #home-title{
+    font-size: 55px;
+    text-shadow: 0px 0px 1px black;
+    color:rgb(255, 255, 255);
+    margin-bottom: 10px;
+}
+#home-score, #guest-score{
+    color:rgb(249, 23, 31);
+    font-size: 120px;
+    margin: -5px auto 30px auto;
+    width: 180px;
+    height: 130px;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#guest, #home{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+button{
+    color:white;
+    background: transparent;
+    border:1px solid white;
+    padding: 13px 15px;
+    border-radius: 5px;
+    font-size: 19px;
+}
